@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Learning</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="learning-page">
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="navbar-left">
+      <div class="logo">
+        <img src="https://cdn-icons-png.flaticon.com/512/906/906175.png" alt="Logo">
+        Course Platform
+      </div>
+    </div>
+
+    <div class="navbar-right">
+      <a href="home.html">Home</a>
+      <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+  <!-- My Learning Section -->
+  <div class="section">
+    <div class="section-header">
+      <h2>My Learning</h2>
+    </div>
+
+    <!-- Empty message -->
+    <div id="emptyMessage" class="empty-message"></div>
+
+    <!-- Enrolled courses will appear here -->
+    <div id="my-learning-courses" class="courses"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

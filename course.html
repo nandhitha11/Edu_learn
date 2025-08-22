@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="course-page">
+
+  <h1 id="courseTitle">Course Title</h1>
+
+  <!-- Progress Bar -->
+  <div class="progress-container">
+    <div id="progressBar" class="progress-bar">0%</div>
+  </div>
+  <p id="progressText">0% completed</p>
+
+  <!-- Lesson Video -->
+  
+<div class="video-container">
+  <video id="lessonVideo" controls>
+    <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</div>
+
+
+  <!-- Certificate Button will appear here -->
+  <div id="certificateContainer"></div>
+
+  <!-- Include jsPDF -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+  <!-- Include your rewritten JS here -->
+  <script src="script.js"></script>
+
+</body>
+</html>

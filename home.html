@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Course Platform - Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="home-page">
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <div class="navbar-left">
+      <div class="logo">
+        <img src="https://cdn-icons-png.flaticon.com/512/906/906175.png" alt="Logo">
+        Course Platform
+      </div>
+      <div class="filters">
+        <select><option>All Categories</option></select>
+        <select><option>All Levels</option></select>
+        <select><option>All Price Levels</option></select>
+      </div>
+    </div>
+
+    <div class="navbar-right">
+      <div class="search-box">
+        <input type="text" placeholder="Search for anything">
+      </div>
+      <span id="userGreeting"></span>
+      <button class="enroll-btn-nav">Enrolled (<span id="enroll-count">0</span>)</button>
+      <button class="cart-btn">Cart <span id="cart-count">0</span></button>
+      <button class="clear-btn">Clear Cart</button>
+      <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>Learn from the best courses online</h1>
+    <p>Upgrade your skills with expert instructors</p>
+  </div>
+
+
+
+  <!-- Courses -->
+  <div class="section">
+    <div class="section-header">
+      <h2>Let's start learning</h2>
+      <a href="learning.html" class="my-learning">My learning</a>
+    </div>
+
+    <div class="courses">
+      <div class="course-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/JavaScript-logo.png" alt="JavaScript">
+        <h3>JavaScript for Beginners</h3>
+        <div class="card-actions">
+          <button class="enroll-btn">Enroll</button>
+          <button class="add-cart">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/38/HTML5_Badge.svg" alt="HTML CSS">
+        <h3>HTML & CSS Complete Guide</h3>
+        <div class="card-actions">
+          <button class="enroll-btn">Enroll</button>
+          <button class="add-cart">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="course-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Selenium_Logo.png" alt="Selenium">
+        <h3>Selenium Tutorial</h3>
+        <div class="card-actions">
+          <button class="enroll-btn">Enroll</button>
+          <button class="add-cart">Add to Cart</button>
+        </div>
+      </div>
+
+      <div class="course-card">
+       <img src="assests/business.jpg" alt="Business Concept Puzzle" style="max-width:100%; border-radius:8px;">
+
+        <h3>Business Strategy</h3>
+        <div class="card-actions">
+          <button class="enroll-btn">Enroll</button>
+          <button class="add-cart">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+ <script src="script.js"></script>
+
+</body>
+</html>
